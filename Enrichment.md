@@ -53,7 +53,8 @@ with open(path_to_en, 'r') as stream:
 
 r = requests.post(
     'http://127.0.0.1:8000/api/v1/atc/enrichment/',
-    json=en
+    json=en,
+    auth=('admin', 'admin')
 )
 ```
 
