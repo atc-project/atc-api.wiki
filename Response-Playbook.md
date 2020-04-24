@@ -85,7 +85,8 @@ with open(path_to_rp, "r") as stream:
 
 r = requests.post(
     "http://127.0.0.1:8000/api/v1/atc/responseplaybook/",
-    json=data
+    json=data,
+    auth=('admin', 'admin')
 )
 ```
 
