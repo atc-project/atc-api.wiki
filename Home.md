@@ -2,10 +2,10 @@
 | --- | --- |
 | [Logging Policy](https://github.com/atc-project/atc-api/wiki/Logging-Policy) | Fully supported |
 | [Data Needed](https://github.com/atc-project/atc-api/wiki/Data-Needed) | Fully supported |
-| [Enrichments](https://github.com/atc-project/atc-api/wiki/Enrichments) | Fully supported |
-| [Response Actions](https://github.com/atc-project/atc-api/wiki/Response-Actions) | Fully supported |
-| [Response Playbooks](https://github.com/atc-project/atc-api/wiki/Response-Playbooks) | Fully supported |
-| [Detection Rules](https://github.com/atc-project/atc-api/wiki/Detection-Rules) | Fully supported |
+| [Enrichments](https://github.com/atc-project/atc-api/wiki/Enrichment) | Fully supported |
+| [Response Actions](https://github.com/atc-project/atc-api/wiki/Response-Action) | Fully supported |
+| [Response Playbooks](https://github.com/atc-project/atc-api/wiki/Response-Playbook) | Fully supported |
+| [Detection Rules](https://github.com/atc-project/atc-api/wiki/Detection-Rule) | Fully supported |
 
 
 * Fully supported - User can view, insert, update and filter the data
