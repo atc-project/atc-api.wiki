@@ -46,7 +46,8 @@ with open(path_to_lp, 'r') as stream:
 
 r = requests.post(
     'http://127.0.0.1:8000/api/v1/atc/loggingpolicy/',
-    json=lp
+    json=lp,
+    auth=('admin', 'admin')
 )
 ```
 
