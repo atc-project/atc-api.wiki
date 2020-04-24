@@ -63,7 +63,8 @@ with open(path_to_dr, 'r') as stream:
 
 r = requests.post(
     'http://127.0.0.1:8000/api/v1/atc/detectionrule/',
-    json=data
+    json=data,
+    auth=('admin', 'admin')
 )
 ```
 
