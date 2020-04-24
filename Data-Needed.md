@@ -52,7 +52,8 @@ with open(path_to_dn, 'r') as stream:
 
 r = requests.post(
     'http://127.0.0.1:8000/api/v1/atc/dataneeded/',
-    json=dn
+    json=dn,
+    auth=('admin', 'admin')
 )
 ```
 
