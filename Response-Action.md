@@ -51,7 +51,8 @@ with open(path_to_ra, "r") as stream:
 
 r = requests.post(
     "http://127.0.0.1:8000/api/v1/atc/responseaction/",
-    json=data
+    json=data,
+    auth=('admin', 'admin')
 )
 ```
 
